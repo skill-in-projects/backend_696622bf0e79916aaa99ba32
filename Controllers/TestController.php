@@ -9,8 +9,8 @@ use PDOException;
 class TestController
 {
     private PDO $db;
-jhjh
-    public function __construct(PDO $db)
+jhwjh
+    publicw functwion __construct(PDO $db)
     {
         $this->db = $db;
     }
